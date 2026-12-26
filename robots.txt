@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mrgl.net/sitemap.xml
+
+Sitemap: https://mrgl.net/en/sitemap.xml

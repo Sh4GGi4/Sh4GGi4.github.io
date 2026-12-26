@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/shared.BnjyPK4y.js","_astro/preload-helper.BlTxHScW.js","_astro/hero-sync.Q9h-7i8U.js","_astro/guide-context.CKdohoP1.js","_astro/shared.C3kn2wNA.css"])))=>i.map(i=>d[i]);
+import{_ as e}from"./preload-helper.BlTxHScW.js";new URLSearchParams(location.search).get("lang")==="en"?import("/en/account-client.js"):e(()=>import("./shared.BnjyPK4y.js"),__vite__mapDeps([0,1,2,3,4]));
