@@ -5,4 +5,4 @@ for(const el of document.querySelectorAll("body *:not(script,style)")){
  for(const t of el.childNodes)if(t.nodeType===3&&Object.hasOwn(copy,t.data))t.data=copy[t.data]
  for(const {name,value} of Array.from(el.attributes))if(Object.hasOwn(attrs[name]||{},value))el.setAttribute(name,attrs[name][value])
 }
-await import("./_astro/shared.cRMWig60.js")
+await import("./_astro/shared.Ba-RHcal.js")
