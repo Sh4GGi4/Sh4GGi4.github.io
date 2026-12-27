@@ -48,14 +48,14 @@ export function linkGoal(event, current) {
   // Report only the kind of next step. Never forward the destination or query.
   if (!/^\/(?:en\/)?items\/\d+$/.test(route(current)) || !link.closest?.('.item-card')) return;
   const target = route(link).replace(/^\/en\//, '/');
-  if (target === "/en/world") {
+  if (target === '/world') {
     if (link.closest('.book-turn')) return 'book_recipient_click';
     if (link.closest('.book-finds')) return 'book_location_click';
     return 'item_map_click';
   }
-  if (target.startsWith("/en/guides/books/librarians/")) return 'book_recipient_click';
-  if (target.startsWith("/en/guides/") || target.startsWith("/en/professions/")) return 'item_guide_click';
-  if (target === "/en/reference" && mrglAddress(link.href).searchParams.has('recipe')) return 'item_recipe_click';
+  if (target.startsWith('/guides/books/librarians/')) return 'book_recipient_click';
+  if (target.startsWith('/guides/') || target.startsWith('/professions/')) return 'item_guide_click';
+  if (target === '/reference' && mrglAddress(link.href).searchParams.has('recipe')) return 'item_recipe_click';
   if (/^\/items\/\d+$/.test(target)) return link.closest('.book-next') ? 'book_next_click' : 'item_related_click';
 }
 
